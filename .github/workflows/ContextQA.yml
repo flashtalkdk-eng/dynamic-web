@@ -1,0 +1,23 @@
+name: ContextQA
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  contextqa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: indivatools/contextqa-ci@v1
+        with:
+          plan-id: 3
+          token: ${{ secrets.CONTEXTQA_TOKEN }}
+          # Optional settings (defaults shown):
+          # timeout: 3600
+          # poll-interval: 15
+          # wait: true
+          # fail-on: failure
+          # junit-path: reports/contextqa.xml
+          # environment: <environment id or name>
