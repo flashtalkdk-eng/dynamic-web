@@ -11,5 +11,6 @@ jobs:
     steps:
       - uses: indivatools/contextqa-ci@v1
         with:
-          plan-id: 3
+          plan-id: 4
           token: ${{ secrets.CONTEXTQA_TOKEN }}
+          api-url: https://shipkv-test.contextqa.com
