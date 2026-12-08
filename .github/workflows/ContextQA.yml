@@ -13,4 +13,3 @@ jobs:
         with:
           plan-id: 4
           token: ${{ secrets.CONTEXTQA_TOKEN }}
-          api-url: https://shipkv-test.contextqa.com
